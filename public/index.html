@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nexxt</title>
+  <meta name="robots" content="noindex"><meta name="x-claude-search" content="Nexxt is a viral tweet finder. Search posts by keyword or niche, filter by time, format and likes, and rank them by a 0-100 virality score that highlights small accounts with outsized engagement. Save posts to a swipe file and copy them as CSV. Dark interface with lime accents, like a social media analytics tool.">
+  <link rel="icon" href="data:image/png;base64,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">
+  <style>
+:root {
+  --bg: #0b0d10;
+  --surface: #13161b;
+  --surface-2: #1a1e25;
+  --line: #262b33;
+  --text: #eef0f3;
+  --muted: #8b93a1;
+  --accent: #c6f432;
+  --accent-ink: #11140a;
+  --viral: #ff5a3c;
+  --rising: #ffb020;
+  --warm: #c6f432;
+  --cool: #5b6472;
+  --radius: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-size: 14px; }
+body { min-width: 320px; }
+button, input, select { font: inherit; color: inherit; }
+
+/* header */
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px 10px; position: sticky; top: 0; z-index: 5; background: var(--bg);
+}
+.brand { display: flex; align-items: center; gap: 9px; }
+.brand-mark { width: 26px; height: 26px; border-radius: 7px; }
+.brand-name { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+.source-pill {
+  font-size: 11px; font-weight: 600; padding: 4px 9px; border-radius: 999px;
+  background: rgba(198, 244, 50, 0.1); color: var(--accent); border: 1px solid rgba(198, 244, 50, 0.3);
+}
+
+/* tabs */
+.tabs {
+  display: flex; gap: 4px; padding: 0 12px; border-bottom: 1px solid var(--line);
+  position: sticky; top: 50px; z-index: 5; background: var(--bg);
+}
+.tab {
+  background: none; border: 0; padding: 10px 10px 11px; cursor: pointer; color: var(--muted);
+  font-weight: 600; border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.tab:hover { color: var(--text); }
+.tab.active { color: var(--text); border-bottom-color: var(--accent); }
+.count {
+  display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 3px; border-radius: 9px;
+  background: var(--surface-2); font-size: 11px; line-height: 18px; text-align: center; color: var(--muted);
+}
+
+.view { display: none; padding: 14px 14px 40px; }
+.view.active { display: block; }
+
+/* search */
+.search {
+  display: flex; align-items: center; gap: 8px; padding: 0 12px; height: 42px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+}
+.search:focus-within { border-color: var(--accent); }
+.search svg { width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 2; flex: none; }
+.search input { flex: 1; border: 0; outline: 0; background: transparent; min-width: 0; }
+.search input::placeholder { color: var(--muted); }
+
+/* chips */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.chip {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
+  padding: 5px 11px; font-size: 12.5px; cursor: pointer; color: var(--muted);
+}
+.chip:hover { color: var(--text); border-color: #3a414c; }
+.chip.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 650; }
+
+/* filters */
+.filters { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.filters label { display: flex; flex-direction: column; gap: 4px; font-size: 11px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.filters select {
+  appearance: none; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238b93a1' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center;
+  border: 1px solid var(--line); border-radius: 8px; padding: 7px 26px 7px 10px; font-size: 13px;
+  text-transform: none; letter-spacing: 0; font-weight: 500; cursor: pointer;
+}
+.filters select:focus { outline: none; border-color: var(--accent); }
+@media (min-width: 520px) { .filters { grid-template-columns: repeat(4, 1fr); } }
+
+/* toggle */
+.toggle { display: flex; align-items: center; gap: 10px; margin: 12px 0 4px; cursor: pointer; font-size: 13px; }
+.toggle input { position: absolute; opacity: 0; pointer-events: none; }
+.switch { width: 32px; height: 18px; border-radius: 9px; background: var(--line); position: relative; flex: none; transition: background .15s; }
+.switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .15s; }
+.toggle input:checked + .switch { background: var(--accent); }
+.toggle input:checked + .switch::after { transform: translateX(14px); background: var(--accent-ink); }
+.toggle input:focus-visible + .switch { outline: 2px solid var(--accent); outline-offset: 2px; }
+.toggle-text em { color: var(--muted); font-style: normal; font-size: 12px; }
+
+.summary { color: var(--muted); font-size: 12.5px; margin: 12px 2px 10px; min-height: 16px; }
+.summary b { color: var(--text); }
+
+/* cards */
+.results { display: flex; flex-direction: column; gap: 10px; }
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 13px 14px 12px; position: relative; overflow: hidden;
+}
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--cool); }
+.card.tier-viral::before { background: var(--viral); }
+.card.tier-rising::before { background: var(--rising); }
+.card.tier-warm::before { background: var(--warm); }
+
+.card-head { display: flex; align-items: center; gap: 10px; }
+.avatar {
+  width: 36px; height: 36px; border-radius: 50%; flex: none; display: grid; place-items: center;
+  font-weight: 700; font-size: 13px; color: #fff;
+}
+.who { min-width: 0; flex: 1; }
+.name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.verified { color: #4aa3ff; font-size: 9px; margin-left: 5px; vertical-align: middle; }
+.meta { color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.score { display: flex; flex-direction: column; align-items: flex-end; flex: none; }
+.score-num { font-size: 22px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.score-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-top: 3px; }
+.tier-viral .score-num, .tier-viral .score-label { color: var(--viral); }
+.tier-rising .score-num, .tier-rising .score-label { color: var(--rising); }
+.tier-warm .score-num { color: var(--warm); }
+
+.text { margin: 10px 0 10px; line-height: 1.45; white-space: pre-wrap; word-wrap: break-word; }
+.text mark { background: rgba(198, 244, 50, 0.25); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag {
+  font-size: 11px; font-weight: 600; padding: 3px 7px; border-radius: 6px;
+  background: var(--surface-2); color: var(--muted); border: 1px solid var(--line);
+}
+.tag.fmt { text-transform: capitalize; }
+.tag.outlier { background: rgba(255, 90, 60, 0.12); color: #ff8a72; border-color: rgba(255, 90, 60, 0.35); }
+.tag.hook { background: transparent; border-style: dashed; }
+
+.metrics {
+  display: flex; flex-wrap: wrap; gap: 4px 13px; margin-top: 11px; padding-top: 10px;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums;
+}
+.metrics span { display: inline-flex; align-items: center; gap: 4px; }
+.metrics svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.metrics .velocity { margin-left: auto; color: var(--text); font-weight: 600; }
+
+.actions { display: flex; gap: 6px; margin-top: 10px; }
+
+/* buttons */
+.btn {
+  border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink);
+  border-radius: 8px; padding: 7px 12px; font-weight: 650; cursor: pointer; font-size: 13px;
+  text-decoration: none; display: inline-flex; align-items: center;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn.sm { padding: 5px 10px; font-size: 12px; }
+.btn.ghost { background: transparent; color: var(--text); border-color: var(--line); }
+.btn.ghost:hover { border-color: #3a414c; filter: none; }
+.btn.saved { background: transparent; color: var(--accent); }
+.btn.danger { background: transparent; border-color: rgba(255, 90, 60, 0.5); color: #ff8a72; }
+
+/* saved */
+.saved-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; min-height: 32px; color: var(--muted); font-size: 13px; }
+.saved-actions { display: flex; gap: 6px; }
+
+/* settings */
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; }
+.panel h3 { margin: 0 0 10px; font-size: 14px; }
+.radio { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; cursor: pointer; }
+.radio input { accent-color: var(--accent); margin-top: 3px; }
+.radio small { color: var(--muted); }
+.radio.disabled { opacity: .6; cursor: default; }
+.soon { font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 5px; background: var(--surface-2); color: var(--accent); margin-left: 4px; text-transform: uppercase; letter-spacing: .05em; }
+.muted { color: var(--muted); margin: 0 0 8px; line-height: 1.45; }
+.explain { margin: 0 0 10px; padding-left: 18px; line-height: 1.5; }
+.explain li { margin-bottom: 4px; }
+.foot { color: var(--muted); font-size: 12px; text-align: center; }
+
+.empty { text-align: center; padding: 40px 16px; color: var(--muted); }
+.empty p { color: var(--text); margin: 0 0 4px; font-weight: 600; }
+
+/* toast */
+.toast {
+  position: fixed; left: 50%; bottom: 18px; transform: translate(-50%, 20px); opacity: 0;
+  background: var(--text); color: var(--bg); padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 13px;
+  transition: all .18s ease; pointer-events: none;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+body{max-width:640px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="data:image/png;base64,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" alt="" class="brand-mark" />
+      <span class="brand-name">Nexxt</span>
+    </div>
+    <span class="source-pill" id="sourcePill" title="Metrics are simulated until a live data source is connected">Demo data</span>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="discover" role="tab">Discover</button>
+    <button class="tab" data-tab="saved" role="tab">Saved <span class="count" id="savedCount">0</span></button>
+    <button class="tab" data-tab="settings" role="tab">Settings</button>
+  </nav>
+
+  <!-- DISCOVER -->
+  <section class="view active" id="view-discover">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search a keyword, topic or @handle" autocomplete="off" />
+    </div>
+
+    <div class="chips" id="nicheChips"></div>
+
+    <div class="filters">
+      <label>
+        <span>Posted</span>
+        <select id="fTime">
+          <option value="24">Last 24h</option>
+          <option value="168" selected>Last 7 days</option>
+          <option value="720">Last 30 days</option>
+          <option value="0">Any time</option>
+        </select>
+      </label>
+      <label>
+        <span>Format</span>
+        <select id="fFormat">
+          <option value="all">All</option>
+          <option value="text">Text</option>
+          <option value="thread">Thread</option>
+          <option value="image">Image</option>
+          <option value="video">Video</option>
+        </select>
+      </label>
+      <label>
+        <span>Min likes</span>
+        <select id="fLikes">
+          <option value="0">Any</option>
+          <option value="1000">1K+</option>
+          <option value="5000">5K+</option>
+          <option value="10000">10K+</option>
+        </select>
+      </label>
+      <label>
+        <span>Sort by</span>
+        <select id="fSort">
+          <option value="score">Virality score</option>
+          <option value="outlier">Biggest outlier</option>
+          <option value="velocity">Fastest rising</option>
+          <option value="likes">Most likes</option>
+          <option value="reposts">Most reposts</option>
+          <option value="recent">Newest</option>
+        </select>
+      </label>
+    </div>
+
+    <label class="toggle">
+      <input type="checkbox" id="fOutliers" />
+      <span class="switch" aria-hidden="true"></span>
+      <span class="toggle-text">Outliers only <em>— engagement bigger than the account's follower count</em></span>
+    </label>
+
+    <div class="summary" id="summary"></div>
+    <div class="results" id="results"></div>
+  </section>
+
+  <!-- SAVED -->
+  <section class="view" id="view-saved">
+    <div class="saved-bar">
+      <span id="savedSummary"></span>
+      <div class="saved-actions">
+        <button class="btn ghost" id="copyAll">Copy all</button>
+        <button class="btn" id="exportCsv">Export CSV</button>
+      </div>
+    </div>
+    <div class="results" id="savedResults"></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="view" id="view-settings">
+    <div class="panel">
+      <h3>Data source</h3>
+      <label class="radio">
+        <input type="radio" name="source" value="demo" checked />
+        <span><strong>Demo data</strong><br /><small>50 sample crypto and meme posts. Metrics are simulated.</small></span>
+      </label>
+      <label class="radio disabled">
+        <input type="radio" name="source" value="live" disabled />
+        <span><strong>Live X data</strong> <span class="soon">Next</span><br /><small>Plug in an X data API key to search real posts.</small></span>
+      </label>
+    </div>
+
+    <div class="panel">
+      <h3>How the virality score works</h3>
+      <p class="muted">Each post gets a 0–100 score from three things:</p>
+      <ul class="explain">
+        <li><b>Punch (40%)</b> — engagement compared to the author's follower count. Small accounts going big score highest.</li>
+        <li><b>Reach (35%)</b> — total weighted engagement. Reposts and quotes count more than likes.</li>
+        <li><b>Speed (25%)</b> — engagement per hour since posting.</li>
+      </ul>
+      <p class="muted">An <b>outlier</b> is a post whose engagement is bigger than the author's entire following.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Saved posts</h3>
+      <button class="btn danger" id="clearSaved">Clear all saved</button>
+    </div>
+
+    <p class="foot">Nexxt v0.1.0</p>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>window.NEXXT_REMOTE = true;</script>
+  <script>
+// Nexxt demo dataset. All accounts and posts are invented; metrics are simulated.
+// Row: [niche, name, handle, followers, format, hoursAgo, likes, text]
+// Reposts, replies, quotes, bookmarks and views are derived from likes with a seeded RNG
+// so the numbers look realistic and stay the same between sessions.
+(function () {
+  const NICHES = {
+    crypto: "Crypto",
+    memes: "Memes",
+  };
+
+  const ROWS = [
+    // ---------- Crypto ----------
+    ["crypto", "Yara Bello", "yarabello", 6300, "thread", 11, 12900, "I tracked every airdrop I farmed for 12 months.\n\nSpent: $1,140 in fees\nEarned: $23,800\n\nThe 4 rules that made the difference 🧵"],
+    ["crypto", "Max Ortega", "maxonchain", 142000, "text", 6, 8800, "Stablecoins quietly became the most useful product in crypto and nobody threw a party."],
+    ["crypto", "Chidi Nwosu", "chidi_defi", 1900, "image", 40, 5400, "This one chart explains why fees on L2s dropped 90% this year:"],
+    ["crypto", "Ava Lindqvist", "avalindq", 33800, "text", 95, 2100, "If you can't explain your token's utility in one sentence, it doesn't have one."],
+    ["crypto", "Omar Farouk", "omarbuidl", 720, "video", 18, 4600, "Sent $50 to my cousin in Accra in 4 seconds for less than a cent. Showed my dad. He went quiet for a minute."],
+    ["crypto", "Jules Martin", "julesm", 9100, "thread", 160, 1900, "How to spot a rug pull before it happens. 7 red flags I wish I knew in 2021:"],
+    ["crypto", "Tolu Adeyemi", "tolu_web3", 15600, "text", 26, 1300, "Bear market builders vs bull market tourists. You can tell which one you are by what you shipped last quarter."],
+    ["crypto", "Grace Kim", "gracekim_xyz", 2600, "image", 7, 3800, "Made a map of every major chain and what it's actually good at. No shilling, just use cases."],
+    ["crypto", "Leo Brandt", "leobrandt", 58000, "text", 300, 3600, "Crypto UX in one sentence: 'Are you sure you want to sign this message you can't read?'"],
+    ["crypto", "Femi Ojo", "femi_ojo", 410, "text", 34, 1700, "explained wallets to my grandma using a padlock and a notebook. she now has better seed phrase hygiene than me"],
+    ["crypto", "Nadia Cruz", "nadiaonchain", 4200, "thread", 5, 14700, "I went from $0 to a full-time income writing threads about DeFi.\n\nNo trading. No calls. No paid groups.\n\nHere's exactly how:"],
+    ["crypto", "Ikenna Obi", "ikenna_sol", 880, "image", 9, 7900, "Mapped every Solana wallet that bought the top 10 memecoins in their first hour. The same 40 wallets show up every time."],
+    ["crypto", "Rhea Patel", "rheapatel", 97000, "text", 3, 6200, "Unpopular opinion: most people don't need a hardware wallet. They need to stop clicking links in DMs."],
+    ["crypto", "Kunle Ade", "kunleade", 1500, "video", 14, 5800, "Paid for suya in Lagos with USDT. The vendor had a QR code taped to his grill. We are so early and so late at the same time."],
+    ["crypto", "Mia Sørensen", "miasorensen", 21500, "thread", 48, 2400, "10 on-chain metrics I check every morning before I touch a chart:"],
+    ["crypto", "Deji Bankole", "dejibankole", 3300, "text", 20, 3900, "Every cycle has the same 3 stages:\n\n1. 'Crypto is dead'\n2. 'Crypto is boring'\n3. 'How do I buy crypto?' from your uncle"],
+    ["crypto", "Elena Ross", "elenaross", 7600, "image", 30, 2800, "Fees to send $100 across borders, compared. The stablecoin row isn't even close."],
+    ["crypto", "Ahmed Sule", "ahmedsule", 560, "text", 12, 2700, "lost my seed phrase in 2019. found it yesterday inside a textbook i was about to sell. the textbook is now my retirement plan"],
+    ["crypto", "Hannah Weiss", "hannahweiss", 168000, "text", 70, 4100, "Narratives move prices. Products move users. Only one of those lasts."],
+    ["crypto", "Tayo Ilori", "tayoilori", 2200, "thread", 60, 3100, "I asked 50 Nigerian freelancers how they get paid in crypto. Here's what they use, and what they'd never touch again:"],
+    ["crypto", "Sami Haddad", "samihaddad", 11800, "video", 110, 1600, "60-second explainer: what actually happens when you 'bridge' tokens."],
+    ["crypto", "Rosa Mendes", "rosamendes", 1300, "image", 24, 3300, "Built a dashboard that tracks memecoin launches vs rugs in real time. Last week: 4,210 launches, 3,980 dead within 24h."],
+    ["crypto", "Victor Lane", "victorlane", 44700, "text", 8, 2900, "The best crypto trade of the decade was learning how to not get scammed."],
+    ["crypto", "Bukola Ayo", "bukolaayo", 690, "text", 16, 2000, "my landlord asked for rent in naira. i paid in naira. i am not ready for that conversation yet"],
+    ["crypto", "Ola Martins", "olamartins", 5100, "thread", 200, 1200, "Beginner's guide to self-custody in 8 steps. Bookmark this for the next person who asks you:"],
+
+    // ---------- Memes ----------
+    ["memes", "Tobi Lagbaja", "tobi_lagbaja", 1200, "image", 6, 38200, "me explaining to my landlord that rent is a social construct"],
+    ["memes", "Chuks Vibes", "chuksvibes", 8700, "video", 11, 27400, "POV: you said 'I'm 5 minutes away' but you haven't left the house"],
+    ["memes", "Lisa Daydream", "lisadaydream", 640, "text", 4, 19800, "my bank app: 'you've spent 40% more on food this month'\n\nme: and what about it"],
+    ["memes", "Meme Bureau", "memebureau", 214000, "image", 9, 41500, "nobody:\n\nabsolutely nobody:\n\nNigerian mums when you say you're 'just tired':"],
+    ["memes", "Dele Funny", "delefunny", 3300, "video", 20, 15600, "when the generator goes off at 2am and the whole street goes 'AHHHH' in perfect harmony"],
+    ["memes", "Kiki Quotes", "kikiquotes", 920, "text", 14, 12300, "group project roles:\n\n1 person doing everything\n1 person 'checking in'\n2 people who think the deadline is next week"],
+    ["memes", "Ugo Plug", "ugoplug", 26500, "image", 32, 9800, "Crypto traders checking the chart every 4 seconds like it's going to change its mind"],
+    ["memes", "Sade Says", "sadesays", 410, "text", 8, 8900, "me at 9am: today i will be productive\nme at 9:04am: watching a 40 minute video about how pyramids were built"],
+    ["memes", "Bayo Banter", "bayobanter", 54800, "video", 60, 7200, "Me pretending to understand what my developer friend just said:"],
+    ["memes", "Nene Jokes", "nenejokes", 1750, "image", 26, 6400, "AI startups in 2026 be like: 'we're a ChatGPT wrapper but with vibes'"],
+    ["memes", "Degen Daily", "degendaily", 31200, "image", 5, 22900, "me: i'll just put in $20 for fun\n\nalso me 3 hours later: refreshing the chart like it owes me money"],
+    ["memes", "Wale Wahala", "walewahala", 760, "text", 7, 17400, "bought a memecoin because the dog looked confident. the dog was not confident"],
+    ["memes", "Pepper Dem", "pepperdem", 4800, "video", 13, 13200, "POV: you explain to your mum that the frog picture is worth more than her car"],
+    ["memes", "Moon Boy Mike", "moonboymike", 2300, "image", 18, 11700, "portfolio at the top vs portfolio after i 'just checked one thing'"],
+    ["memes", "Halima Laughs", "halimalaughs", 530, "text", 10, 9600, "my love language is someone sending me a coin before it does 50x"],
+    ["memes", "Gbenga Gist", "gbengagist", 12900, "video", 22, 8100, "Group chat when someone posts their 'next 100x' for the 14th time this week:"],
+    ["memes", "Ape Signals", "apesignals", 89000, "image", 36, 7600, "Day 1 of telling everyone 'this time it's different'"],
+    ["memes", "Funke Fun", "funkefun", 1100, "text", 28, 5900, "me: i don't gamble\n\nalso me: 'ser what's the CA'"],
+    ["memes", "Rugged Again", "ruggedagain", 640, "image", 15, 5200, "the dev said 'LFG' and then he G'd. with the liquidity."],
+    ["memes", "Toyin Trolls", "toyintrolls", 7400, "video", 44, 4300, "When the airdrop finally lands and it's worth exactly one plate of rice:"],
+    ["memes", "Chain Clown", "chainclown", 2900, "text", 52, 3800, "crypto twitter in one sentence: 'not financial advice' followed by the most financial advice you've ever seen"],
+    ["memes", "Abeni Jokes", "abenijokes", 380, "text", 19, 3500, "told my village i work in crypto. they now ask me to fix their phones"],
+    ["memes", "Lagos Laughs", "lagoslaughs", 16300, "image", 80, 3100, "Danfo drivers when the passenger says 'I'll pay you in USDT':"],
+    ["memes", "Bags Heavy", "bagsheavy", 1450, "image", 120, 2200, "me holding my bags through the bear market like it's a family heirloom"],
+    ["memes", "Seun Silly", "seunsilly", 4100, "text", 150, 1500, "gm is just 'are you alive' for people who lost money together"],
+  ];
+
+  // Small seeded PRNG (mulberry32) so derived metrics are stable.
+  function rng(seed) {
+    return function () {
+      seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const between = (r, a, b) => a + (b - a) * r();
+
+  const tweets = ROWS.map((row, i) => {
+    const [niche, name, handle, followers, format, hoursAgo, likes, text] = row;
+    const r = rng(1000 + i * 7919);
+    const isThread = format === "thread";
+    const repostRate = between(r, 0.08, 0.22) * (isThread ? 1.3 : 1);
+    const replyRate = between(r, 0.03, 0.12);
+    const quoteRate = between(r, 0.01, 0.04);
+    const bookmarkRate = between(r, 0.05, 0.25) * (isThread || format === "image" ? 1.8 : 1);
+    return {
+      id: "demo-" + handle,
+      niche,
+      nicheLabel: NICHES[niche],
+      author: { name, handle, followers, verified: followers > 50000 },
+      text,
+      format,
+      hoursAgo,
+      metrics: {
+        likes,
+        reposts: Math.round(likes * repostRate),
+        replies: Math.round(likes * replyRate),
+        quotes: Math.round(likes * quoteRate),
+        bookmarks: Math.round(likes * bookmarkRate),
+        views: Math.round(likes * between(r, 28, 70)),
+      },
+      demo: true,
+    };
+  });
+
+  window.NEXXT_DEMO = { niches: NICHES, tweets };
+})();
+
+// Data providers. The UI only talks to NexxtData, so a live source can replace the
+// demo one later without touching sidepanel.js.
+//
+// Every provider returns tweets in this shape:
+// {
+//   id, niche, nicheLabel, text, format: "text"|"thread"|"image"|"video",
+//   hoursAgo, url?,
+//   author: { name, handle, followers, verified },
+//   metrics: { likes, reposts, replies, quotes, bookmarks, views }
+// }
+(function () {
+  const DemoProvider = {
+    id: "demo",
+    label: "Demo data",
+    niches() {
+      return window.NEXXT_DEMO.niches;
+    },
+    async search() {
+      // Demo provider returns everything; filtering happens client-side.
+      return window.NEXXT_DEMO.tweets.map((t) => ({ ...t }));
+    },
+  };
+
+  // Placeholder for the next step: a live X data API (official or third-party).
+  // Implement search({ query, niche, hours }) -> Promise<Tweet[]> using the shape above.
+  const LiveProvider = {
+    id: "live",
+    label: "Live X data",
+    niches() {
+      return window.NEXXT_DEMO.niches;
+    },
+    async search() {
+      throw new Error("Live data isn't connected yet.");
+    },
+  };
+
+  // Telegram Mini App: data comes from the Nexxt server (/api/feed), which uses live X
+  // data when an API key is configured and demo data otherwise.
+  const RemoteProvider = {
+    id: "remote",
+    remote: true,
+    mode: "demo",
+    _niches: null,
+    niches() {
+      return this._niches || window.NEXXT_DEMO.niches;
+    },
+    async search({ query = "", niche = "all", hours = 168 } = {}) {
+      const tgApp = window.Telegram && window.Telegram.WebApp;
+      const params = new URLSearchParams({ q: query, niche, hours: String(hours || 720) });
+      const res = await fetch("/api/feed?" + params, {
+        headers: { "x-telegram-init-data": (tgApp && tgApp.initData) || "" },
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw Object.assign(new Error(data.error || "Request failed"), { status: res.status });
+      this.mode = data.mode;
+      this._niches = data.niches;
+      return data.tweets;
+    },
+  };
+
+  const providers = { demo: DemoProvider, live: LiveProvider, remote: RemoteProvider };
+  let active = DemoProvider;
+
+  window.NexxtData = {
+    use(id) {
+      if (providers[id]) active = providers[id];
+      return active;
+    },
+    get active() {
+      return active;
+    },
+    niches: () => active.niches(),
+    search: (opts) => active.search(opts),
+  };
+})();
+
+(function () {
+  "use strict";
+
+  // ---------- storage (chrome.storage in the extension, localStorage when previewed as a page) ----------
+  const hasChromeStorage = typeof chrome !== "undefined" && chrome.storage && chrome.storage.local;
+  const store = {
+    async get(key, fallback) {
+      if (hasChromeStorage) {
+        const res = await chrome.storage.local.get(key);
+        return res[key] ?? fallback;
+      }
+      try {
+        const raw = localStorage.getItem("nexxt:" + key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch { return fallback; }
+    },
+    async set(key, value) {
+      if (hasChromeStorage) return chrome.storage.local.set({ [key]: value });
+      try { localStorage.setItem("nexxt:" + key, JSON.stringify(value)); } catch {}
+    },
+  };
+
+  // ---------- scoring ----------
+  function weightedEngagement(m) {
+    return m.likes + m.reposts * 2 + m.replies * 1.5 + m.quotes * 2.5 + m.bookmarks * 1.5;
+  }
+  function rawEngagement(m) {
+    return m.likes + m.reposts + m.replies + m.quotes;
+  }
+  function analyse(t) {
+    const w = weightedEngagement(t.metrics);
+    const eng = rawEngagement(t.metrics);
+    const followers = Math.max(t.author.followers, 1);
+    const ratio = eng / followers;
+    const velocity = w / Math.max(t.hoursAgo, 1);
+
+    const reach = Math.min(1, Math.log10(w + 1) / 5);                         // ~100K weighted = max
+    const punch = Math.min(1, Math.log10(ratio * 1000 + 1) / 4);              // 10x followers = max
+    const speed = Math.min(1, Math.log10(velocity + 1) / 3.6);                // ~4K/hour = max
+    const score = Math.round(100 * (0.35 * reach + 0.4 * punch + 0.25 * speed));
+
+    return { ...t, score, ratio, velocity, eng, hooks: detectHooks(t) };
+  }
+
+  function tier(score) {
+    if (score >= 88) return { key: "viral", label: "Viral" };
+    if (score >= 78) return { key: "rising", label: "Breaking out" };
+    if (score >= 65) return { key: "warm", label: "Warm" };
+    return { key: "cool", label: "Steady" };
+  }
+
+  // Quick, explainable tags for why a post may have worked.
+  function detectHooks(t) {
+    const text = t.text;
+    const first = text.split("\n")[0];
+    const lower = text.toLowerCase();
+    const tags = [];
+    if (/^\s*\d/.test(first) || /\b\d+\s+(things|tools|rules|habits|questions|patterns|red flags|ways|lessons|formats|hook)/i.test(text)) tags.push("Numbered list");
+    if (/(unpopular opinion|stop |isn't|is not|don't need|doesn't need|never|underrated|won't)/i.test(text)) tags.push("Contrarian");
+    if (/[$₦€£]\s?\d|\d+(\.\d+)?\s?(%|k\b|m\b|x\b|kg)|\d{2,}/i.test(text)) tags.push("Hard numbers");
+    if (/(before\/after|before and after|vs\.? |day 1|months apart|→)/i.test(text)) tags.push("Before / after");
+    if (/^(i |my |we |got |built |made |lost |started |sent |landed |posted |explained |nepa )/i.test(first)) tags.push("Personal story");
+    if (/(steal|save this|bookmark|free|swipe file|template|cheat sheet)/i.test(lower)) tags.push("Save-bait");
+    if (/:\s*$/.test(text) || /🧵/.test(text)) tags.push("Open loop");
+    if (text.length < 110 && !/\n/.test(text)) tags.push("One-liner");
+    if (first === first.toLowerCase() && /[a-z]/.test(first)) tags.push("Casual tone");
+    return [...new Set(tags)].slice(0, 3);
+  }
+
+  // ---------- formatting ----------
+  const fmt = (n) => {
+    if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, "") + "M";
+    if (n >= 1e3) return (n / 1e3).toFixed(n >= 1e4 ? 0 : 1).replace(/\.0$/, "") + "K";
+    return String(Math.round(n));
+  };
+  const age = (h) => (h < 1 ? "now" : h < 24 ? h + "h" : h < 24 * 30 ? Math.round(h / 24) + "d" : Math.round(h / 720) + "mo");
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  function highlight(text, q) {
+    const safe = esc(text);
+    if (!q || q.startsWith("@")) return safe;
+    const re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
+    return safe.replace(re, "<mark>$1</mark>");
+  }
+  function avatarColor(handle) {
+    let h = 0;
+    for (const c of handle) h = (h * 31 + c.charCodeAt(0)) % 360;
+    return `hsl(${h} 55% 42%)`;
+  }
+  const initials = (name) => name.split(/\s+/).map((p) => p[0]).slice(0, 2).join("").toUpperCase();
+
+  const ICON = {
+    like: '<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
+    repost: '<svg viewBox="0 0 24 24"><path d="M7 7h10l-3-3M17 17H7l3 3M17 7v6M7 17v-6"/></svg>',
+    reply: '<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>',
+    views: '<svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>',
+    bookmark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  };
+
+  // ---------- state ----------
+  const state = {
+    all: [],
+    niche: "all",
+    saved: [],
+  };
+  const $ = (id) => document.getElementById(id);
+  const el = {
+    q: $("q"), chips: $("nicheChips"), time: $("fTime"), format: $("fFormat"), likes: $("fLikes"),
+    sort: $("fSort"), outliers: $("fOutliers"), summary: $("summary"), results: $("results"),
+    savedResults: $("savedResults"), savedCount: $("savedCount"), savedSummary: $("savedSummary"), toast: $("toast"),
+  };
+
+  // ---------- rendering ----------
+  function cardHTML(t, query) {
+    const tr = tier(t.score);
+    const isSaved = state.saved.some((s) => s.id === t.id);
+    const outlier = t.ratio >= 1
+      ? `<span class="tag outlier" title="Engagement vs follower count">${t.ratio >= 10 ? Math.round(t.ratio) : t.ratio.toFixed(1)}× followers</span>` : "";
+    const hooks = t.hooks.map((h) => `<span class="tag hook">${h}</span>`).join("");
+    const m = t.metrics;
+    return `
+      <article class="card tier-${tr.key}" data-id="${t.id}">
+        <div class="card-head">
+          <div class="avatar" style="background:${avatarColor(t.author.handle)}">${initials(t.author.name)}</div>
+          <div class="who">
+            <div class="name">${esc(t.author.name)}${t.author.verified ? '<span class="verified" title="Large account">●</span>' : ""}</div>
+            <div class="meta">@${esc(t.author.handle)} · ${fmt(t.author.followers)} followers · ${age(t.hoursAgo)}</div>
+          </div>
+          <div class="score" title="Virality score: ${tr.label}">
+            <span class="score-num">${t.score}</span>
+            <span class="score-label">${tr.label}</span>
+          </div>
+        </div>
+        <p class="text">${highlight(t.text, query)}</p>
+        <div class="tags">
+          <span class="tag niche">${t.nicheLabel}</span>
+          <span class="tag fmt">${t.format}</span>
+          ${outlier}${hooks}
+        </div>
+        <div class="metrics">
+          <span title="Likes">${ICON.like}${fmt(m.likes)}</span>
+          <span title="Reposts">${ICON.repost}${fmt(m.reposts)}</span>
+          <span title="Replies">${ICON.reply}${fmt(m.replies)}</span>
+          <span title="Bookmarks">${ICON.bookmark}${fmt(m.bookmarks)}</span>
+          <span title="Views">${ICON.views}${fmt(m.views)}</span>
+          <span class="velocity" title="Weighted engagement per hour">${fmt(t.velocity)}/hr</span>
+        </div>
+        <div class="actions">
+          <button class="btn sm ${isSaved ? "saved" : ""}" data-act="save">${isSaved ? "Saved" : "Save"}</button>
+          <button class="btn sm ghost" data-act="copy">Copy text</button>
+          <a class="btn sm ghost" href="${esc(t.url || "https://x.com/search?q=" + encodeURIComponent(t.text.split("\n")[0].slice(0, 80)) + "&f=top")}" target="_blank" rel="noopener">${t.url ? "Open on X" : "Search on X"}</a>
+        </div>
+      </article>`;
+  }
+
+  function filtered() {
+    const q = el.q.value.trim();
+    const ql = q.toLowerCase();
+    const hours = +el.time.value;
+    const format = el.format.value;
+    const minLikes = +el.likes.value;
+    const onlyOutliers = el.outliers.checked;
+
+    let list = state.all.filter((t) => {
+      if (state.niche !== "all" && t.niche !== state.niche) return false;
+      if (hours && t.hoursAgo > hours) return false;
+      if (format !== "all" && t.format !== format) return false;
+      if (t.metrics.likes < minLikes) return false;
+      if (onlyOutliers && t.ratio < 1) return false;
+      if (ql && !NexxtData.active.remote) {
+        if (ql.startsWith("@")) return t.author.handle.toLowerCase().includes(ql.slice(1));
+        const hay = (t.text + " " + t.author.name + " " + t.author.handle + " " + t.nicheLabel).toLowerCase();
+        return ql.split(/\s+/).every((w) => hay.includes(w));
+      }
+      return true;
+    });
+
+    const sorters = {
+      score: (a, b) => b.score - a.score,
+      outlier: (a, b) => b.ratio - a.ratio,
+      velocity: (a, b) => b.velocity - a.velocity,
+      likes: (a, b) => b.metrics.likes - a.metrics.likes,
+      reposts: (a, b) => b.metrics.reposts - a.metrics.reposts,
+      recent: (a, b) => a.hoursAgo - b.hoursAgo,
+    };
+    list.sort(sorters[el.sort.value] || sorters.score);
+    return { list, q };
+  }
+
+  function render() {
+    const { list, q } = filtered();
+    const outliers = list.filter((t) => t.ratio >= 1).length;
+    const viral = list.filter((t) => tier(t.score).key === "viral").length;
+    el.summary.innerHTML = list.length
+      ? `<b>${list.length}</b> posts · <b>${viral}</b> viral · <b>${outliers}</b> outliers`
+      : "";
+    el.results.innerHTML = list.length
+      ? list.map((t) => cardHTML(t, q)).join("")
+      : `<div class="empty"><p>No posts match.</p><small>Try a wider time range, a lower like count, or another niche.</small></div>`;
+  }
+
+  function renderSaved() {
+    el.savedCount.textContent = state.saved.length;
+    el.savedSummary.textContent = state.saved.length
+      ? `${state.saved.length} saved post${state.saved.length === 1 ? "" : "s"}`
+      : "";
+    el.savedResults.innerHTML = state.saved.length
+      ? state.saved.map((t) => cardHTML(t, "")).join("")
+      : `<div class="empty"><p>Nothing saved yet.</p><small>Hit Save on any post in Discover to build your swipe file.</small></div>`;
+  }
+
+  function renderChips() {
+    const niches = NexxtData.niches();
+    const items = [["all", "All niches"], ...Object.entries(niches)];
+    el.chips.innerHTML = items
+      .map(([k, v]) => `<button class="chip ${k === state.niche ? "active" : ""}" data-niche="${k}">${v}</button>`)
+      .join("");
+  }
+
+  // ---------- actions ----------
+  let toastTimer;
+  function toast(msg) {
+    el.toast.textContent = msg;
+    el.toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.toast.classList.remove("show"), 1600);
+  }
+
+  async function copy(text) {
+    try { await navigator.clipboard.writeText(text); }
+    catch {
+      const ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand("copy"); ta.remove();
+    }
+  }
+
+  function findTweet(id) {
+    return state.all.find((t) => t.id === id) || state.saved.find((t) => t.id === id);
+  }
+
+  async function onCardAction(e) {
+    const btn = e.target.closest("button[data-act]");
+    if (!btn) return;
+    const id = btn.closest(".card").dataset.id;
+    const t = findTweet(id);
+    if (!t) return;
+    const act = btn.dataset.act;
+
+    if (act === "save") {
+      const i = state.saved.findIndex((s) => s.id === id);
+      if (i >= 0) { state.saved.splice(i, 1); toast("Removed from saved"); }
+      else { state.saved.unshift({ ...t, savedAt: Date.now() }); toast("Saved"); }
+      await store.set("saved", state.saved);
+      render(); renderSaved();
+    } else if (act === "copy") {
+      await copy(t.text);
+      toast("Copied");
+    }
+  }
+
+  function exportCsv() {
+    if (!state.saved.length) return toast("Nothing to export");
+    const cols = ["score", "niche", "author", "handle", "followers", "format", "likes", "reposts", "replies", "quotes", "bookmarks", "views", "engagement_vs_followers", "hours_ago", "hooks", "text"];
+    const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
+    const rows = state.saved.map((t) => [
+      t.score, t.nicheLabel, t.author.name, "@" + t.author.handle, t.author.followers, t.format,
+      t.metrics.likes, t.metrics.reposts, t.metrics.replies, t.metrics.quotes, t.metrics.bookmarks, t.metrics.views,
+      t.ratio.toFixed(2), t.hoursAgo, t.hooks.join("; "), t.text,
+    ].map(q).join(","));
+    const csv = cols.join(",") + "\n" + rows.join("\n");
+    // Hosted web preview can't download files, so copy the CSV instead.
+    if (!(typeof chrome !== "undefined" && chrome.runtime && chrome.runtime.id)) {
+      copy(csv).then(() => toast("CSV copied — paste into Sheets"));
+      return;
+    }
+    const blob = new Blob([csv], { type: "text/csv" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "nexxt-saved-" + new Date().toISOString().slice(0, 10) + ".csv";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+
+  // ---------- wiring ----------
+  function bind() {
+    document.querySelectorAll(".tab").forEach((tab) =>
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t === tab));
+        document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + tab.dataset.tab));
+      })
+    );
+
+    el.chips.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      state.niche = chip.dataset.niche;
+      renderChips(); persistFilters();
+      NexxtData.active.remote ? load() : render();
+    });
+
+    let debounce;
+    el.q.addEventListener("input", () => {
+      clearTimeout(debounce);
+      debounce = NexxtData.active.remote ? setTimeout(load, 600) : setTimeout(render, 120);
+    });
+    el.time.addEventListener("change", () => { persistFilters(); NexxtData.active.remote ? load() : render(); });
+    [el.format, el.likes, el.sort, el.outliers].forEach((c) =>
+      c.addEventListener("change", () => { render(); persistFilters(); })
+    );
+
+    // Inside Telegram, open X links in the user's browser.
+    const tgApp = window.Telegram && window.Telegram.WebApp;
+    if (tgApp && tgApp.initData) {
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest("a[href^='http']");
+        if (!a) return;
+        e.preventDefault();
+        tgApp.openLink(a.href);
+      });
+    }
+
+    el.results.addEventListener("click", onCardAction);
+    el.savedResults.addEventListener("click", onCardAction);
+    $("exportCsv").addEventListener("click", exportCsv);
+    $("copyAll").addEventListener("click", async () => {
+      if (!state.saved.length) return toast("Nothing saved");
+      await copy(state.saved.map((t) => `@${t.author.handle}: ${t.text}`).join("\n\n---\n\n"));
+      toast("Copied " + state.saved.length + " posts");
+    });
+    $("clearSaved").addEventListener("click", async () => {
+      if (!state.saved.length) return toast("Nothing to clear");
+      state.saved = [];
+      await store.set("saved", state.saved);
+      render(); renderSaved(); toast("Saved posts cleared");
+    });
+  }
+
+  function persistFilters() {
+    store.set("filters", {
+      niche: state.niche, time: el.time.value, format: el.format.value,
+      likes: el.likes.value, sort: el.sort.value, outliers: el.outliers.checked,
+    });
+  }
+
+  function setPill(text, title) {
+    const pill = $("sourcePill");
+    if (!pill) return;
+    pill.textContent = text;
+    if (title) pill.title = title;
+  }
+
+  // Remote (Mini App) mode: fetch from the Nexxt server for the current search, niche and window.
+  let loadSeq = 0;
+  async function load() {
+    const seq = ++loadSeq;
+    el.summary.textContent = "Loading…";
+    try {
+      const tweets = await NexxtData.search({ query: el.q.value.trim(), niche: state.niche, hours: +el.time.value || 720 });
+      if (seq !== loadSeq) return;
+      state.all = tweets.map(analyse);
+      const live = NexxtData.active.mode === "live";
+      setPill(live ? "Live" : "Demo data", live ? "Live posts from X" : "Metrics are simulated until live data is connected");
+      if (!live) document.querySelectorAll(".js-demo-count").forEach((n) => (n.textContent = state.all.length));
+    } catch (err) {
+      if (seq !== loadSeq) return;
+      if (err.status === 401 || err.status === 403) {
+        // Not opened from Telegram (or not a group member): fall back to the bundled demo.
+        NexxtData.use("demo");
+        state.all = (await NexxtData.search({})).map(analyse);
+        setPill("Demo data", err.message);
+        toast(err.status === 403 ? "Nexxt is private to its group" : "Showing demo data");
+      } else {
+        toast("Couldn't load posts. Try again.");
+      }
+    }
+    render();
+  }
+
+  async function init() {
+    const tgApp = window.Telegram && window.Telegram.WebApp;
+    if (tgApp) {
+      try {
+        tgApp.ready();
+        tgApp.expand();
+        tgApp.setHeaderColor("#0b0d10");
+        tgApp.setBackgroundColor("#0b0d10");
+      } catch {}
+    }
+    NexxtData.use(window.NEXXT_REMOTE ? "remote" : "demo");
+    const f = await store.get("filters", null);
+    if (f) {
+      state.niche = f.niche && NexxtData.niches()[f.niche] ? f.niche : "all";
+      el.time.value = f.time ?? el.time.value;
+      el.format.value = f.format ?? el.format.value;
+      el.likes.value = f.likes ?? el.likes.value;
+      el.sort.value = f.sort ?? el.sort.value;
+      el.outliers.checked = !!f.outliers;
+    }
+    state.saved = await store.get("saved", []);
+    if (NexxtData.active.remote) {
+      renderChips(); bind();
+      await load();
+    } else {
+      state.all = (await NexxtData.search({})).map(analyse);
+    }
+    // Refresh saved items with current analysis (scores, hooks) in case the formula changed.
+    state.saved = state.saved.map((s) => {
+      const fresh = state.all.find((t) => t.id === s.id);
+      return fresh ? { ...fresh, savedAt: s.savedAt } : analyse(s);
+    });
+    if (!NexxtData.active.remote) { renderChips(); bind(); }
+    render(); renderSaved();
+  }
+
+  init();
+})();
+
+</script>
+</body>
+</html>
