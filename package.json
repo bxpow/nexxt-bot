@@ -1,0 +1,7 @@
+{
+  "name": "nexxt-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nexxt — viral crypto and meme post finder as a Telegram bot and Mini App",
+  "engines": { "node": ">=18" }
+}
