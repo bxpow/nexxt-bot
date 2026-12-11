@@ -79,7 +79,11 @@ module.exports = async (req, res) => {
     }
   } catch (err) {
     console.error(err);
-    await send("Something went wrong fetching posts. Try again in a minute.");
+    await send(
+      err.status === 429
+        ? "Nexxt is busy: the data plan allows one search every few seconds. Try again shortly."
+        : "Something went wrong fetching posts. Try again in a minute."
+    );
   }
   return res.status(200).json({ ok: true });
 };
